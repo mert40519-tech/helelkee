@@ -1,0 +1,23 @@
+# Core dependencies
+telethon>=1.28.5
+flask>=2.3.0
+
+# Flask dependencies (usually auto-installed)
+werkzeug>=2.3.0
+jinja2>=3.1.0
+click>=8.1.0
+itsdangerous>=2.1.0
+
+# Cryptography for Telegram sessions
+cryptg>=0.4.0
+
+# Optional: Better performance for crypto operations
+pycryptodome>=3.18.0
+
+# Optional: HTTP proxy support for Telegram
+python-socks[asyncio]>=2.3.0
+aiohttp-socks>=0.8.0
+
+# Optional: Speedups
+uvloop>=0.17.0; sys_platform != "win32"
+
