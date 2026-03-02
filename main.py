@@ -79,8 +79,8 @@ class SecurityConfig:
     MAX_DELAY: float = 180.0          # Maksimum 3 dakika
     BASE_DELAY: float = 60.0          # Temel gecikme
     
-    DAILY_LIMIT_PER_ACCOUNT: int = 15  # Günlük MAX 15 kişi (güvenli)
-    HOURLY_LIMIT: int = 5              # Saatlik max 5
+    DAILY_LIMIT_PER_ACCOUNT: int = 300  # Günlük MAX 15 kişi (güvenli)
+    HOURLY_LIMIT: int = 100              # Saatlik max 5
     COOLDOWN_HOURS: int = 24
     
     # === BEHAVIORAL PROTECTION ===
@@ -99,8 +99,8 @@ class SecurityConfig:
     MUTUAL_CONTACTS_ONLY: bool = True  # SADECE karşılıklı iletişimde olanlar
     SKIP_RECENTLY_JOINED: bool = True  # Yeni katılanları atla
     MIN_ACCOUNT_AGE_DAYS: int = 30     # Minimum hesap yaşı
-    SKIP_PREMIUM_USERS: bool = True    # Premium kullanıcıları atla (dikkat çeker)
-    SKIP_VERIFIED_USERS: bool = True   # Onaylı kullanıcıları atla
+    SKIP_PREMIUM_USERS: bool = False    # Premium kullanıcıları atla (dikkat çeker)
+    SKIP_VERIFIED_USERS: bool = False   # Onaylı kullanıcıları atla
     
     # === PROXY & NETWORK ===
     PROXIES: List[str] = None
@@ -135,17 +135,17 @@ class SecurityConfig:
 CONFIG = SecurityConfig(
     ACCOUNTS=[
         {
-            "api_id": 12345678,
-            "api_hash": "your_api_hash",
-            "phone": "+905551234567",
-            "session_name": "account1",
-            "device_model": "iPhone14,2",
-            "system_version": "iOS 16.5",
-            "app_version": "9.6.3"
+            "api_id": 37904607,
+            "api_hash": "-1003800074562",
+            "phone": "+16592016452",
+            "session_name": "katre",
+            "device_model": "SAMSUNG GALAXY A54 5G",
+            "system_version": "ANDROİD 14",
+            "app_version": "12.4.3"
         },
     ],
-    SOURCE_GROUPS=[-1001234567890],
-    TARGET_GROUP=-1009876543210,
+    SOURCE_GROUPS=[-1003800074562],
+    TARGET_GROUP=-1003238483214,
     
     # ULTRA GÜVENLİK
     MIN_DELAY=60.0,
